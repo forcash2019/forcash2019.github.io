@@ -22,4 +22,3 @@
 Anonymous users can read the public table and call the validated upsert function, but cannot directly update or delete rows. The public function can still be abused to submit fake readings; there is no per-visitor rate limiting.
 
 The site footer shows total page visits. It increments once per page load through a Supabase RPC and does not store visitor IDs. Run `supabase.sql` to create the counter table and function. Since the counter endpoint is public, automated reloads or direct requests can inflate it.
-# AXS Signal
